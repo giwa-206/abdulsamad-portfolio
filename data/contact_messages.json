@@ -1,0 +1,29 @@
+[
+  {
+    "id": "f026c86a-a9c4-4d90-bdf5-0de8228b43d5",
+    "fullName": "Ada Lovelace",
+    "email": "ada@example.com",
+    "subject": "Backend Role Inquiry",
+    "message": "Hello Abdulsamad, reaching out about a backend engineering opportunity.",
+    "receivedAt": "2026-12-08T22:05:32.623Z",
+    "forwardedToWebhook": false
+  },
+  {
+    "id": "b7edbfb6-2767-4ca2-9329-4086a8212afa",
+    "fullName": "Tunde Adebayo",
+    "email": "tunde@example.com",
+    "subject": "Full-Stack Role Inquiry",
+    "message": "Hi Abdulsamad, testing your portfolio contact form end to end.",
+    "receivedAt": "2026-12-06T20:41:25.858Z",
+    "forwardedToWebhook": false
+  },
+  {
+    "id": "bdcfdc62-bb55-4c36-93b4-0d2707e00937",
+    "fullName": "Chinedu Okafor",
+    "email": "chinedu@techstudio.ng",
+    "subject": "Full-Stack Engineering Opportunity",
+    "message": "Hello Abdulsamad, we reviewed your FastAPI and React architecture work and would love to discuss a role.",
+    "receivedAt": "2026-12-04T23:04:30.250Z",
+    "forwardedToWebhook": false
+  }
+]

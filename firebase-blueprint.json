@@ -1,0 +1,47 @@
+{
+  "entities": {
+    "WorkspaceProfile": {
+      "title": "WorkspaceProfile",
+      "description": "Private cloud workspace record for an authenticated portfolio visitor using Google Sign-In.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the owner."
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "Display name shown in the user's cloud session."
+        },
+        "lastVisitedApp": {
+          "type": "string",
+          "enum": ["portfolio", "jobflow", "devpulse", "campusconnect"],
+          "description": "Last portfolio application opened by the user."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the workspace profile was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the workspace profile was updated."
+        }
+      },
+      "required": ["uid", "displayName", "lastVisitedApp", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/workspace_profiles/{userId}": {
+      "schema": {
+        "$ref": "#/entities/WorkspaceProfile"
+      },
+      "description": "Owner-only cloud workspace profile keyed by Firebase Auth UID."
+    }
+  }
+}
